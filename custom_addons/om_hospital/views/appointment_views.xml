@@ -50,6 +50,15 @@
                             <field name="product_id" />
                             <field name="qty" />
                         </tree>
+                        <form>
+                            <sheet>
+                                <group>
+                                    <field name="product_id" />
+                                    <field name="qty" />
+                                </group>
+                            </sheet>
+                        </form>
+
                     </field>
                 </sheet>
                 <div class="oe_chatter">

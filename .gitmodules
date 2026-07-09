@@ -1,0 +1,4 @@
+[submodule "external_addons/stock-logistics-barcode"]
+	path = external_addons/stock-logistics-barcode
+	url = https://github.com/OCA/stock-logistics-barcode.git
+	branch = 17.0
